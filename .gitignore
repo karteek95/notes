@@ -216,3 +216,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+Agentic_AI_Engineering/.ipynb_checkpoints
